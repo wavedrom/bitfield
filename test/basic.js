@@ -20,6 +20,14 @@ const dat = {
     opt: {
       hspace: 800
     }
+  },
+  dark: {
+    src: alpha,
+    dst: [],
+    opt: {
+      hspace: 800,
+      skin: 'dark'
+    }
   }
 };
 describe('basic', function() {
